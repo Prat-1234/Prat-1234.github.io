@@ -267,7 +267,7 @@ footer{background:rgba(255,255,255,0.01);border-top:1px solid var(--border);padd
     </div>
     <div class="hero-stats fade-in">
       <div class="stat"><span class="stat-num">2</span><span class="stat-label">AWS Certifications</span></div>
-      <div class="stat"><span class="stat-num">4</span><span class="stat-label">Projects Built</span></div>
+      <div class="stat"><span class="stat-num">5</span><span class="stat-label">Projects Built</span></div>
       <div class="stat"><span class="stat-num">14+</span><span class="stat-label">AWS Services</span></div>
     </div>
     <div>
@@ -327,7 +327,7 @@ footer{background:rgba(255,255,255,0.01);border-top:1px solid var(--border);padd
           <span class="pill">CloudWatch</span><span class="pill">CloudTrail</span>
           <span class="pill">GuardDuty</span><span class="pill">AWS Config</span>
           <span class="pill">Amazon Bedrock</span><span class="pill">EventBridge</span>
-          <span class="pill">SNS Alerts</span>
+          <span class="pill">SNS Alerts</span><span class="pill">Incident Troubleshooting</span>
         </div>
       </div>
       <div class="card skill-card fade-in">
@@ -339,7 +339,7 @@ footer{background:rgba(255,255,255,0.01);border-top:1px solid var(--border);padd
           <span class="pill">Python</span><span class="pill">Bash</span><span class="pill">boto3</span>
           <span class="pill">AWS CLI</span><span class="pill">Git / GitHub</span>
           <span class="pill">Docker</span><span class="pill">Terraform</span>
-          <span class="pill">GitHub Actions (OIDC)</span>
+          <span class="pill">GitHub Actions (OIDC)</span><span class="pill">Nginx</span>
           <span class="pill">Linux</span><span class="pill">CCNA Fundamentals</span>
         </div>
       </div>
@@ -483,6 +483,26 @@ footer{background:rgba(255,255,255,0.01);border-top:1px solid var(--border);padd
           </div>
           <div class="project-links">
             <a href="https://github.com/Prat-1234/cloudops-incident-intelligence" target="_blank" class="project-link">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card project-card fade-in">
+        <div class="project-card-inner">
+          <h3 class="project-title">Docker Hands-On Troubleshooting Labs</h3>
+          <p style="font-size:13px;color:var(--secondary);font-weight:600;margin-bottom:12px;">Docker · Linux · Incident Troubleshooting · In Progress</p>
+          <p class="project-desc">A lab series built around realistic container failures, with each lab documented as an incident report backed by real terminal evidence. Lab 01 (completed) investigated an Nginx container that exited with code 255, restored the service, configured the <code>unless-stopped</code> restart policy, and validated recovery through a controlled Docker Desktop restart. Further labs on networking, volumes, Compose, health checks, CI/CD and ECR are planned.</p>
+          <div class="project-role"><strong>Highlights:</strong> Structured incident methodology · Log and container-state analysis · Restart-policy recovery validated (HTTP 200, same container ID) · 15-lab roadmap</div>
+          <div class="project-tags">
+            <span class="project-tag">Docker</span><span class="project-tag">Linux</span>
+            <span class="project-tag">WSL2</span><span class="project-tag">Nginx</span>
+            <span class="project-tag">Troubleshooting</span><span class="project-tag">Git</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Prat-1234/docker-hands-on-troubleshooting-labs" target="_blank" class="project-link">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
               GitHub
             </a>
